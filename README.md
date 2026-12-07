@@ -29,7 +29,6 @@ To wire the NestJS providers, bind `TenantMembershipService` to a concrete membe
 
 `Small NestJS and React example showing server-side tenant membership checks and tenant-scoped data access. Educational sample; not production code.`
 
-Before making a repository public, review every file for secrets, personal data, copied employer code, and accidental production identifiers. Add a license only if you are comfortable granting those reuse terms.
 
 ## References
 
